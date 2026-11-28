@@ -1,0 +1,22 @@
+body
+{
+    background-color: lightgoldenrodyellow;
+}
+
+img 
+{
+    display: block;
+    margin: 0 auto;
+    border: 2px solid black;
+}
+
+h1
+{
+    color: darkred;
+}
+
+.food-img
+{
+    float: right;
+    border: 2px dashed brown;
+}
